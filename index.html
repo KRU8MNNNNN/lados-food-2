@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lado's Food</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="logo">Lado's Food</div>
+        <div class="nav-section">
+            <button id="themeBtn">Theme</button>
+            <div class="burgerbtn" id="burgerIcon">☰</div>
+            <nav id="nav">
+                <a href="index.html">HOME</a>
+                <a href="cart.html">CART</a>
+                <a href="reg.html">REGISTRATION</a>
+                <a href="#" id="loginBtn">LOGIN</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div id="products"></div>
+    </div>
+
+    <div id="loginModal" class="modal">
+        <div class="modal-content">
+            <span id="closeMdl">X</span>
+            <h2>Login</h2>
+            <input type="number" id="loginPhone" placeholder="Phone Number">
+            <input type="password" id="loginPass" placeholder="Password">
+            <button id="submitLogin">Sign In</button>
+        </div>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
